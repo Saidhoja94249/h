@@ -1,0 +1,126 @@
+header{
+    width: 1440px;
+height: 82px;
+background: #000000;
+padding: 1px;
+display: flex;
+align-items: center;
+}
+header img:first-child{
+    width: 56px;
+height: 46px;
+margin-left: 57px;
+}
+
+header img.second-child{
+margin-left: 914px;
+width: 30px;
+height: 30px;
+}
+header h3.third-child{
+font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+color: #FFFFFF;
+}
+header img.fourth-child{
+width: 10px;
+height: 10px;
+margin-left: 11px;
+}
+header h2{
+    width: 192px;
+height: 82px;
+background:#F1A900 ;
+display: flex;
+align-items: center;
+justify-content: center;
+margin-left: 30px;
+}
+div{
+    width: 1440px;
+height: 44px;
+background: #222222;
+display: flex;
+align-items: center;
+gap: 117px;
+}
+div h4{
+font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+color: #FFFFFF;
+}
+main{
+    width: 1440px;
+height: 797px;
+background-image: url(4.png);
+display: flex;
+align-items: center;
+padding: 1px;
+flex-wrap: wrap;
+background-size: cover;
+}
+main h3{
+    width: 235px;
+height: 73px;
+font-family: Inter;
+font-weight: 700px;
+font-style: Bold;
+font-size: 40px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+align-items: center;
+justify-content: center;
+display: flex;
+margin-top: 349px;
+}
+main h1{
+width: 966px;
+height: 202px;
+border-radius: 10px;
+margin-left: 263px;
+background: #f0a80054;
+margin-bottom: 142px;
+font-family: Inter;
+font-weight: 700px;
+font-style: Bold;
+font-size: 64px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+color: #FFFFFF;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+footer{
+    width: 1440px;
+height: 101px;
+background-color: #000000;
+padding: 1px;
+display: flex;
+align-items: center;
+}
+footer img{
+    width: 56px;
+height: 46px;
+margin-left: 57px;
+gap: 52px;
+}
+.bba{
+    width: 24px;
+height: 24px;
+}
